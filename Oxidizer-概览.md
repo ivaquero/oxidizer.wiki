@@ -1,3 +1,5 @@
+# Oxidizer
+
 [![CI](https://github.com/ivaquero/oxidizer/actions/workflows/main.yml/badge.svg)](https://github.com/ivaquero/oxidizer/actions/workflows/main.yml)
 [![licence](https://img.shields.io/github/license/ivaquero/oxidizer)](https://github.com/ivaquero/oxidizer/blob/master/LICENSE)
 ![code size](https://img.shields.io/github/languages/code-size/ivaquero/oxidizer.svg)
@@ -81,7 +83,8 @@ Oxidizer 起初主要为非管理员用户设计，用于快速搭建跨平台�
 ### 2.3. 其他实用的 Rust 工具
 
 - [x] `pueue`：命令行并行任务管理器
-- [x] `hyperfine`：命令行性能测试工具
+- [x] `hyperfine`：终端性能测试工具
+- [ ] `ouch`：终端无痛压缩&解压工具
 - [ ] `navi`：交互式命令行工具小抄
 - [ ] `espanso`：输入法扩展器（推荐尝试）
 
@@ -178,6 +181,14 @@ Oxidizer 通过 Homebrew 或 Scoop 管理包和软件，以绕过管理员权限
 |     winget     |  `w`   |        `winget.json`         |
 |     zellij     |  `zj`  |         `config.kdl`         |
 |     zellij     | `zjl_` |          `layouts`           |
+
+> `_` 表示文件夹
+
+Oxidizer 使用 [ouch](https://github.com/ouch-org/ouch)（需要自行安装）压缩或解压缩文件，提供 3 个快捷命令
+
+- `zpf`：压缩
+- `uzpf`：解压缩
+- `lzpf`：显示压缩文件中的内容
 
 ## 4. 软件管理
 
