@@ -53,7 +53,7 @@ Oxidizer 起初主要为非管理员用户设计，用于快速搭建跨平台�
 - 统一接口 & 丝滑操作
 - 超级快！（当前载入时间 < 1 秒）
 
-### 2.1. 命令行替换（推荐以下所有）
+### 2.1. CLI 工具替换
 
 ☑️ 表示默认安装
 
@@ -69,23 +69,23 @@ Oxidizer 起初主要为非管理员用户设计，用于快速搭建跨平台�
 - [ ] 使用 `tokei` 替换 `cloc`
 - [ ] 使用 `starship` 替换 `powerline10k` 和 `ohmyposh`
 
-### 2.2. 软件替换
+> `Nushell` 是一个 Rust 编写的全平台 Shell，但其目前不支持动态地址，而且其插件只支持 Rust 和 Python，而不是其内置的 Nu 语言。
+
+### 2.2. TUI 工具替换
 
 - [x] 使用 `gitui` 替换 `lazygit`
 - [x] 使用 `bottom` 替换 `top` 和 `htop`
-- [ ] 使用 `wezTerm` 或 `alacritty` 替换 `iterm2` 和 `windows terminal`
 - [ ] 使用 `broot` 替换 `ranger`
 - [ ] 使用 `helix` 替换 `neovim`
+- [ ] 使用 `navi`：替换 `cheat.sh`
 - [ ] 使用 `zellij` 替换 `tmux`（目前不支持 Windows）
-
-> `Nushell` 是一个 Rust 编写的全平台 Shell，但其目前不支持动态地址，而且其插件只支持 Rust 和 Python，而不是其内置的 Nu 语言。
 
 ### 2.3. 其他实用的 Rust 工具
 
-- [x] `pueue`：命令行并行任务管理器
 - [x] `hyperfine`：终端性能测试工具
-- [ ] `ouch`：终端无痛压缩&解压工具
-- [ ] `navi`：交互式命令行工具小抄
+- [x] `ouch`：终端无痛压缩&解压工具
+- [x] `pueue`：命令行并行任务管理器
+- [ ] 使用 `wezTerm` 或 `alacritty` 替换 `iterm2` 和 `windows terminal`
 - [ ] `espanso`：输入法扩展器（推荐尝试）
 
 ### 2.4. 插件总结
@@ -169,7 +169,8 @@ Oxidizer 通过 Homebrew 或 Scoop 管理包和软件，以绕过管理员权限
 |     julia      | `jlm`  |       `Manifest.toml`        |
 |    jupyter     |  `jn`  | `jupyter_notebook_config.py` |
 |     latex      |  `tl`  |        `texlive-pkgs`        |
-|      node      |  `nj`  |       `node-pkgs.txt`        |
+|      node      |  `nj`  |           `.npmrc`           |
+|      node      | `njx`  |       `node-pkgs.txt`        |
 |     pueue      |  `pu`  |         `pueue.yml`          |
 |     pueue      | `pua`  |     `pueue_aliases.yml`      |
 |     cargo      |  `cg`  |        `config.toml`         |
@@ -223,6 +224,7 @@ Oxidizer 致力于为各个包管理器提供统一的接口，以减轻敲击�
 | `*pn`  |     pin     |    ✅    |    ✅     |           |         |            |             |     ✅     |            |            |
 | `*upn` |    unpin    |    ✅    |    ✅     |           |         |            |             |     ✅     |            |            |
 | `*dp`  |   depends   |    ✅    |    ✅     |    ✅     |         |     ✅     |             |     ✅     |     ✅     |            |
+| `*rdp` |    needs    |          |           |    ✅     |         |            |             |     ✅     |            |            |
 | `*xa`  |  add repo   |    ✅    |    ✅     |    ✅     |         |            |             |            |     ✅     |            |
 | `*xrm` | remove repo |    ✅    |    ✅     |    ✅     |         |            |             |            |     ✅     |            |
 | `*xls` |  list repo  |          |           |    ✅     |         |            |             |            |     ✅     |            |
