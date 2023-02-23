@@ -80,15 +80,18 @@ Oxidizer 起初主要为非管理员用户设计，用于快速搭建跨平台�
 - [ ] 使用 `navi`：替换 `cheat.sh`
 - [ ] 使用 `zellij` 替换 `tmux`（目前不支持 Windows）
 
-### 2.3. 其他实用的 Rust 工具
+### 2.3. GUI 工具替换
+
+- [ ] 使用 `wezTerm` 或 `alacritty` 替换 `iterm2` 和 `windows terminal`
+
+### 2.4. 其他实用的 Rust 工具
 
 - [x] `hyperfine`：终端性能测试工具
 - [x] `ouch`：终端无痛压缩&解压工具
 - [x] `pueue`：命令行并行任务管理器
-- [ ] 使用 `wezTerm` 或 `alacritty` 替换 `iterm2` 和 `windows terminal`
 - [ ] `espanso`：输入法扩展器（推荐尝试）
 
-### 2.4. 插件总结
+### 2.5. 插件总结
 
 |                       插件                        | Linux | macOS | Windows | 自动加载？ |
 | :-----------------------------------------------: | :---: | :---: | :-----: | :--------: |
@@ -231,12 +234,12 @@ Oxidizer 致力于为各个包管理器提供统一的接口，以减轻敲击�
 
 特别地，Oxidizer 提供两组后缀为`p`的实验性函数，用于并行安装和下载软件包
 
-- brew：`bisp`, `biscp`, `bupp`, `bupap`
+- brew：`bisp`, `biscp`, `bupp`, `bupgp`
 - scoop：`sisp`, `supp`
 
 例如，当需要安装 2 个及以上的包时，可以使用 `bisp [pkg1] [pkg1]` 代替 `bis [pkg1] [pkg1]`，进行并行下载安装。
 
-同理，`biscp`, `bupp`, `bupap` 分别为 `bisc`, `bup`, `bupa` 的并行版本。
+同理，`biscp`, `bupp`, `bupgp` 分别为 `bisc`, `bup`, `bupg` 的并行版本。
 
 使用并行功能前，需要启动 pueue 服务
 
