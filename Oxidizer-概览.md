@@ -199,14 +199,14 @@ Oxidizer 使用 [ouch](https://github.com/ouch-org/ouch)（需要自行安装）
 
 ## 4. 软件管理
 
-- `init_*`
-  - 文件：安装 Oxidizer 自带的配置文件，
-- `up_*`
-  - 文件：安装自定义文件夹 `$OX_BACKUP` 中的配置文件
 - `back_*`
   - 文件：将配置文件保存至自定义文件夹 `$OX_BACKUP`
+- `up_*`
+  - 文件：根据自定义文件夹 `$OX_BACKUP` 中的配置文件安装
+- `clean_*`
+  - 文件：根据自定义文件夹 `$OX_BACKUP` 中的配置文件清理
 
-`init_*` 适用于 `brew`，`scoop`，`conda`；`up_*`和`back_*`适用于`brew`，`scoop`，`conda`，`vscode`，`espanso`，`julia`，`texlive`，`node`
+`back_*` 和 `up_*` 适用于 `brew`，`scoop`，`conda`，`vscode`，`espanso`，`julia`，`texlive`，`node`；`clean_*` 只适用于 `brew`。
 
 ## 5. 包管理
 
@@ -271,7 +271,7 @@ bss pu
 部分快捷命令被包含在对应的系统扩展中
 
 - `ox-macos` `oxpm`：自启动，包含 `mas`
-- `ox-apt` `oxpa`：自启动，包含 `apt`
+- `ox-debians` `oxpd`：自启动，包含 `apt`
 - `ox-windows` `oxpw`：自启动，包含 `winget`、`wsl`·
 - `ox-flatpak` `oxpf`：可选
 
