@@ -1,7 +1,7 @@
 # Oxidizer
 
 [![CI](https://github.com/ivaquero/oxidizer/actions/workflows/main.yml/badge.svg)](https://github.com/ivaquero/oxidizer/actions/workflows/main.yml)
-[![licence](https://img.shields.io/github/license/ivaquero/oxidizer)](https://github.com/ivaquero/oxidizer/blob/master/LICENSE)
+[![license](https://img.shields.io/github/license/ivaquero/oxidizer)](https://github.com/ivaquero/oxidizer/blob/master/LICENSE)
 ![code size](https://img.shields.io/github/languages/code-size/ivaquero/oxidizer.svg)
 ![repo size](https://img.shields.io/github/repo-size/ivaquero/oxidizer.svg)
 
@@ -63,12 +63,13 @@ Oxidizer 起初主要为非管理员用户设计，用于快速搭建跨平台�
   - [x] 使用 `dust` 替换 `du`
   - [x] 使用 `lsd` 替换 `ls`
 - non-coreutils
-  - [x] 使用 `fd` 替换 `find`
-  - [x] 使用 `tre` 替换 `tree`
+  - [x] 使用 `hyperfine` 替换 `time`
   - [x] 使用 `ripgrep` 替换 `grep`
   - [x] 使用 `sd` 替换 `sed`
   - [x] 使用 `tealdeer` 替换 `tldr` 和 `man`
-  - [x] 使用 `zoxide` 替换 `cd` 和 `z.lua`
+  - [x] 使用 `tre` 替换 `tree`
+  - [x] 使用 `zoxide` 替换 `cd` 和 `z`
+  - [ ] 使用 `fd` 替换 `find`
   - [ ] 使用 `tokei` 替换 `cloc`
   - [ ] 使用 `starship` 替换 `powerline10k` 和 `ohmyposh`
 
@@ -89,7 +90,7 @@ Oxidizer 起初主要为非管理员用户设计，用于快速搭建跨平台�
 
 ### 2.4. 其他实用的 Rust 工具
 
-- [x] `hyperfine`：终端性能测试工具
+- [x] `onefetch`：命令行 Git 信息工具
 - [x] `ouch`：终端无痛压缩&解压工具
 - [x] `pueue`：命令行并行任务管理器
 - [ ] `espanso`：输入法扩展器（推荐尝试）
